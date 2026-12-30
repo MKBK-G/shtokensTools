@@ -1,0 +1,36 @@
+{
+  "environment": "demo",
+  "input": "examples",
+  "output": "outputs",
+  "vendors": [
+    "DEMO_CLOUD"
+  ],
+  "aliases": {
+    "vendor": {
+      "示例云": "DEMO_CLOUD"
+    }
+  },
+  "levels": {
+    "示例甲": "L3"
+  },
+  "mapping": {
+    "upstream": {
+      "DEMO_CLOUD": {
+        "depth": 2
+      }
+    }
+  },
+  "rules": {
+    "amount": "0.01",
+    "tokens": "0",
+    "low": "0.1",
+    "high": "1",
+    "price_ratio": "0.2"
+  },
+  "required": {
+    "upstream": [
+      "original",
+      "discounted"
+    ]
+  }
+}
